@@ -10,7 +10,7 @@ This guide takes you from an empty SharePoint site to a working Complaints Track
 
 | Stage | What you do | Where |
 | --- | --- | --- |
-| 0 | Gather what you need and decide four things | Your head |
+| 0 | Gather what you need and decide four things | Preparation (no system needed) |
 | 1 | Put the starter workbook, the two scripts and the helper list on SharePoint; fill Config | SharePoint, Excel |
 | 2 | Import the solution and fill the 11 variables | Power Apps |
 | 3 | Find the workbook IDs and re-pick the two scripts | Power Automate |
